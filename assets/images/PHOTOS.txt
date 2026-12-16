@@ -1,0 +1,9 @@
+Placez ici vos photos (.jpg) avec ces noms :
+1.jpg  Appareil photo
+2.jpg  Robe de soirée
+3.jpg  VTT
+4.jpg  Vidéoprojecteur
+5.jpg  Aspirateur
+6.jpg  Grande valise
+7.jpg  Costume homme
+8.jpg  Chemise à carreaux (photo en ligne déjà prévue)
